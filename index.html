@@ -28,6 +28,7 @@
           <button class="tab" type="button" role="tab" id="tab-mini" aria-controls="panel-mini" aria-selected="false" tabindex="-1">Mini projects</button>
           <button class="tab" type="button" role="tab" id="tab-now" aria-controls="panel-now" aria-selected="false" tabindex="-1">Working on</button>
           <button class="tab" type="button" role="tab" id="tab-notes" aria-controls="panel-notes" aria-selected="false" tabindex="-1">Notes</button>
+          <button class="tab" type="button" role="tab" id="tab-blog" aria-controls="panel-blog" aria-selected="false" tabindex="-1">Blog</button>
           <button class="tab" type="button" role="tab" id="tab-interests" aria-controls="panel-interests" aria-selected="false" tabindex="-1">Interests</button>
           <button class="tab" type="button" role="tab" id="tab-mini-interests" aria-controls="panel-mini-interests" aria-selected="false" tabindex="-1">Mini interests</button>
           <button class="tab" type="button" role="tab" id="tab-art" aria-controls="panel-art" aria-selected="false" tabindex="-1">Art</button>
@@ -107,6 +108,18 @@
               <span class="card-link">Read <span aria-hidden="true">&rarr;</span></span>
             </a>
           </div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="panel-blog" aria-labelledby="tab-blog" hidden>
+          <!--
+            To add a post:
+            1. Copy blog/_template.html to blog/your-post-name.html and fill it in.
+            2. Put its pictures in blog/images/.
+            3. Add a line like this inside the list below (newest at the top):
+               <li><a href="blog/your-post-name.html">Post title</a><time datetime="2026-10-29">Oct 29, 2026</time></li>
+          -->
+          <ul class="post-list">
+          </ul>
         </div>
 
         <div class="panel" role="tabpanel" id="panel-interests" aria-labelledby="tab-interests" hidden>

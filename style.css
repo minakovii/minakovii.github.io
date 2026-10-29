@@ -223,6 +223,121 @@ a.card:hover { border-color: #c8c8c8; }
 }
 
 .panel[hidden] { display: none; }
+.post-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.post-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid #e8e8e8;
+  font-size: 15px;
+}
+
+.post-list a { color: #202124; }
+.post-list a:hover { text-decoration: underline; }
+
+.post-list time,
+.post-date {
+  color: #5f6368;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.post { padding: 56px 0; }
+
+.back-link {
+  color: #5f6368;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.post h1 {
+  margin: 24px 0 6px;
+  font-size: 28px;
+}
+
+.post-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.post-title h1 { margin: 0; }
+
+.post .avatar {
+  width: 36px;
+  height: 36px;
+  border: 1px solid #e8e8e8;
+  border-radius: 50%;
+}
+
+.post-title + .post-date {
+  display: block;
+  margin-top: 6px;
+}
+
+.post h2 {
+  margin: 32px 0 10px;
+  font-size: 20px;
+}
+
+.post h3 {
+  margin: 24px 0 8px;
+  font-size: 16px;
+}
+
+.post p,
+.post li {
+  color: #3c4043;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.post a:not(.back-link) {
+  color: #202124;
+  text-decoration: underline;
+}
+
+.post figure { margin: 24px 0; }
+
+.post img {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+}
+
+.post figcaption {
+  margin-top: 6px;
+  color: #5f6368;
+  font-size: 13px;
+}
+
+.post pre {
+  overflow-x: auto;
+  padding: 14px;
+  border: 1px solid #e8e8e8;
+  border-radius: 4px;
+  background: #f6f6f6;
+}
+
+.post code {
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 0.9em;
+}
+
+.post blockquote {
+  margin: 20px 0;
+  padding: 2px 16px;
+  border-left: 3px solid #e8e8e8;
+  color: #5f6368;
+}
 @media (max-width: 640px) {
   .intro { padding: 64px 0 40px; }
   .grid { grid-template-columns: 1fr; }

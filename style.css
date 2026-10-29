@@ -338,6 +338,49 @@ a.card:hover { border-color: #c8c8c8; }
   border-left: 3px solid #e8e8e8;
   color: #5f6368;
 }
+.art-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+}
+
+.art-tile {
+  display: block;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.art-tile img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.art-tile:hover,
+.art-tile:active,
+.art-tile:focus-visible {
+  position: relative;
+  z-index: 1;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.lightbox {
+  max-width: 92vw;
+  max-height: 92vh;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-out;
+}
+
+.lightbox::backdrop { background: rgba(0, 0, 0, 0.8); }
+
+.lightbox img {
+  display: block;
+  max-width: 92vw;
+  max-height: 92vh;
+}
 @media (max-width: 640px) {
   .intro { padding: 64px 0 40px; }
   .grid { grid-template-columns: 1fr; }

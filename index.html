@@ -151,10 +151,11 @@
         </div>
 
         <div class="panel" role="tabpanel" id="panel-art" aria-labelledby="tab-art" hidden>
-          <div class="grid">
-            <div class="card">
-              <h3>TBA</h3>
-            </div>
+          <!--
+            To add art: put the image in the art/ folder, then add a line like this inside the div below:
+            <a class="art-tile" href="art/your-image.png"><img src="art/your-image.png" alt="Short description" loading="lazy"></a>
+          -->
+          <div class="art-grid">
           </div>
         </div>
       </section>
@@ -165,6 +166,9 @@
       </section>
     </main>
 
+    <dialog class="lightbox" id="lightbox">
+      <img id="lightbox-img" alt="">
+    </dialog>
     <footer class="footer">
       <p>&copy; <span id="year">2026</span> minakovii</p>
     </footer>
@@ -179,6 +183,18 @@
         link.textContent = address;
         document.getElementById("contact-slot").replaceChildren(link);
       });
+      const lightbox = document.getElementById("lightbox");
+      const lightboxImg = document.getElementById("lightbox-img");
+      document.addEventListener("click", (e) => {
+        const tile = e.target.closest(".art-tile");
+        if (!tile || !lightbox.showModal) return;
+        e.preventDefault();
+        const img = tile.querySelector("img");
+        lightboxImg.src = tile.href;
+        lightboxImg.alt = img ? img.alt : "";
+        lightbox.showModal();
+      });
+      lightbox.addEventListener("click", () => lightbox.close());
       const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
       function selectTab(tab) {
         tabs.forEach((t) => {

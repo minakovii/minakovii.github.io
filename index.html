@@ -1,223 +1,39 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>minakovii</title>
-    <meta name="description" content="Projects by minakovii.">
-    <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-    <header class="topbar">
-      <a class="brand" href="./">minakovii</a>
-      <nav class="nav">
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
-
-    <main>
-      <section class="intro">
-        <h1>minakovii</h1>
-        <p class="summary">I build tools that make things a little easier for the people around me, and I'm interested in security, system design, machine learning, and game development.</p>
-      </section>
-
-      <section class="projects" id="projects" aria-label="Work">
-        <div class="tabs" role="tablist" aria-label="Sections">
-          <button class="tab" type="button" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="true">Projects</button>
-          <button class="tab" type="button" role="tab" id="tab-mini" aria-controls="panel-mini" aria-selected="false" tabindex="-1">Mini projects</button>
-          <button class="tab" type="button" role="tab" id="tab-now" aria-controls="panel-now" aria-selected="false" tabindex="-1">Working on</button>
-          <button class="tab" type="button" role="tab" id="tab-notes" aria-controls="panel-notes" aria-selected="false" tabindex="-1">Notes</button>
-          <button class="tab" type="button" role="tab" id="tab-blog" aria-controls="panel-blog" aria-selected="false" tabindex="-1">Blog</button>
-          <button class="tab" type="button" role="tab" id="tab-interests" aria-controls="panel-interests" aria-selected="false" tabindex="-1">Interests</button>
-          <button class="tab" type="button" role="tab" id="tab-mini-interests" aria-controls="panel-mini-interests" aria-selected="false" tabindex="-1">Mini interests</button>
-          <button class="tab" type="button" role="tab" id="tab-art" aria-controls="panel-art" aria-selected="false" tabindex="-1">Art</button>
-        </div>
-
-        <div class="panel" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects">
-          <div class="grid">
-            <a class="card" href="https://minicampos.onrender.com" target="_blank" rel="noopener">
-              <div class="card-head">
-                <h3>MinicampOS</h3>
-                <span class="tag">Live</span>
-              </div>
-              <p>A site for clubs/organizations to manage members, events, and attendance. Has Google sign-in and QR check-in.</p>
-              <dl class="stats">
-                <div>
-                  <dt>Organizations</dt>
-                  <dd id="stat-organizations">&ndash;</dd>
-                </div>
-              </dl>
-              <span class="card-link">Visit site <span aria-hidden="true">&rarr;</span></span>
-            </a>
-
-            <a class="card" href="https://contextvuln.onrender.com" target="_blank" rel="noopener">
-              <div class="card-head">
-                <h3>ContextVuln</h3>
-                <span class="tag">Live</span>
-              </div>
-              <p>Shows which vulnerabilities to patch first using real exploit data. Might take a minute to load up.</p>
-              <span class="card-link">Visit site <span aria-hidden="true">&rarr;</span></span>
-            </a>
-          </div>
-        </div>
-
-        <div class="panel" role="tabpanel" id="panel-mini" aria-labelledby="tab-mini" hidden>
-          <div class="grid">
-            <div class="card">
-              <h3>TBA</h3>
-
-            </div>
-          </div>
-        </div>
-
-        <div class="panel" role="tabpanel" id="panel-now" aria-labelledby="tab-now" hidden>
-          <div class="grid">
-            <div class="card">
-              <div class="card-head">
-                <h3>AI agent red-teaming tool</h3>
-                <span class="tag">Planning</span>
-              </div>
-              <p>Testing if AI agents can be tricked into doing stuff.</p>
-            </div>
-            <div class="card">
-              <div class="card-head">
-                <h3>Series glossary extension</h3>
-                <span class="tag">Planning</span>
-              </div>
-              <p>A browser extension to keep track of terms in manhwas and novels.</p>
-            </div>
-            <div class="card">
-              <div class="card-head">
-                <h3>File converter</h3>
-                <span class="tag">Planning</span>
-              </div>
-              <p>MP4 to GIF, and PDF/Word files that don't break in Google Docs.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="panel" role="tabpanel" id="panel-notes" aria-labelledby="tab-notes" hidden>
-          <div class="grid">
-            <a class="card" href="https://contextvuln.onrender.com/methodology" target="_blank" rel="noopener">
-              <div class="card-head">
-                <h3>How ContextVuln works</h3>
-                <span class="tag">Write-up</span>
-              </div>
-              <p>How the ContextVuln score works and the ML experiment. (2.0 coming soon)</p>
-              <span class="card-link">Read <span aria-hidden="true">&rarr;</span></span>
-            </a>
-          </div>
-        </div>
-
-        <div class="panel" role="tabpanel" id="panel-blog" aria-labelledby="tab-blog" hidden>
-          <!--
-            To add a post:
-            1. Copy blog/_template.html to blog/your-post-name.html and fill it in.
-            2. Put its pictures in blog/images/.
-            3. Add a line like this inside the list below (newest at the top):
-               <li><a href="blog/your-post-name.html">Post title</a><time datetime="2026-10-29">Oct 29, 2026</time></li>
-          -->
-          <ul class="post-list">
-          </ul>
-        </div>
-
-        <div class="panel" role="tabpanel" id="panel-interests" aria-labelledby="tab-interests" hidden>
-          <div class="grid">
-            <div class="card">
-              <h3>Security</h3>
-              <p>Finding vulnerabilities and AI security.</p>
-            </div>
-            <div class="card">
-              <h3>Machine learning</h3>
-              <p>Training models and testing them.</p>
-            </div>
-            <div class="card">
-              <h3>Game AI</h3>
-              <p>NPCs that adapt to player behavior and movement.</p>
-            </div>
-            <div class="card">
-              <h3>Systems</h3>
-              <p>System design, low-level code, embedded, aerospace.</p>
-            </div>
-          </div>
-        </div>
-        <div class="panel" role="tabpanel" id="panel-mini-interests" aria-labelledby="tab-mini-interests" hidden>
-          <div class="grid">
-            <div class="card">
-              <h3>TBA</h3>
-            </div>
-          </div>
-        </div>
-
-        <div class="panel" role="tabpanel" id="panel-art" aria-labelledby="tab-art" hidden>
-          <!--
-            To add art: put the image in the art/ folder, then add a line like this inside the div below:
-            <a class="art-tile" href="art/your-image.png"><img src="art/your-image.png" alt="Short description" loading="lazy"></a>
-          -->
-          <div class="art-grid">
-          </div>
-        </div>
-      </section>
-      <section class="projects" id="contact" aria-labelledby="contact-title">
-        <h2 id="contact-title">Contact</h2>
-        <p class="section-note">Want to talk about a project or work on something together?</p>
-        <p id="contact-slot"><button class="contact-button" type="button" id="show-email">Show email</button></p>
-      </section>
-    </main>
-
-    <dialog class="lightbox" id="lightbox">
-      <img id="lightbox-img" alt="">
-    </dialog>
-    <footer class="footer">
-      <p>&copy; <span id="year">2026</span> minakovii</p>
-    </footer>
-
-    <script>
-      document.getElementById("year").textContent = new Date().getFullYear();
-      document.getElementById("show-email").addEventListener("click", () => {
-        const address = ["minakoyuuu", "gmail.com"].join("@");
-        const link = document.createElement("a");
-        link.className = "contact-email";
-        link.href = "mailto:" + address;
-        link.textContent = address;
-        document.getElementById("contact-slot").replaceChildren(link);
-      });
-      const lightbox = document.getElementById("lightbox");
-      const lightboxImg = document.getElementById("lightbox-img");
-      document.addEventListener("click", (e) => {
-        const tile = e.target.closest(".art-tile");
-        if (!tile || !lightbox.showModal) return;
-        e.preventDefault();
-        const img = tile.querySelector("img");
-        lightboxImg.src = tile.href;
-        lightboxImg.alt = img ? img.alt : "";
-        lightbox.showModal();
-      });
-      lightbox.addEventListener("click", () => lightbox.close());
-      const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
-      function selectTab(tab) {
-        tabs.forEach((t) => {
-          const on = t === tab;
-          t.setAttribute("aria-selected", on ? "true" : "false");
-          t.tabIndex = on ? 0 : -1;
-          document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
-        });
-      }
-      tabs.forEach((tab, i) => {
-        tab.addEventListener("click", () => selectTab(tab));
-        tab.addEventListener("keydown", (e) => {
-          if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
-          const next = tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length];
-          selectTab(next);
-          next.focus();
-        });
-      });      fetch("https://minicampos.onrender.com/api/stats")
-        .then((r) => (r.ok ? r.json() : Promise.reject()))
-        .then((d) => {
-          document.getElementById("stat-organizations").textContent = d.organizations.toLocaleString();
-        })
-        .catch(() => {});
-    </script>
-  </body>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>minakovii</title>
+<meta name="description" content="small tools i build for things that bug me.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="brand" href="#top">minakovii</a><nav><a href="#changelog">changelog</a><a href="#projects">projects</a><a href="#about">about me</a><a href="#contact">contact</a></nav></header>
+<section class="hero" id="top"><canvas class="art" id="snow" role="img" aria-label="falling ascii snow"></canvas><div class="text"><h1>minakovii</h1><p class="lead">hi, i'm minakovii (a nickname of course). i make small tools for things that bug me, like losing my place in a webnovel or saving images into the wrong folder.</p><p class="lead">lately it's security, machine learning, and learning to draw.</p></div></section>
+<section class="flow" id="changelog"><div><h2>Changelog</h2><ol class="log"><li><time>Dec 10</time><span><em>Portfolio</em> New design.</span></li><li><time>Nov 29</time><span><em>Novel Tracker</em> Folders, cover uploads, phone access.</span></li><li><time>Nov 12</time><span><em>Quick Save</em> New themes, and a normal window with a taskbar button.</span></li><li><time>Nov 10</time><span><em>MinicampOS</em> A round of bug fixes.</span></li><li><time>Oct 29</time><span><em>Portfolio</em> Added tabs and the ContextVuln write-up.</span></li></ol></div><div><h2>Working on</h2><ul class="now"><li><span class="nname">AI red-teaming tool</span><span class="ntext">Testing whether AI agents can be tricked into doing things.</span></li><li><span class="nname soon">Coming soon</span></li><li><span class="nname soon">Coming soon</span></li></ul></div></section>
+<section class="projects" id="projects"><h2>Projects</h2><div class="rows">
+<div class="row">
+  <h3><button class="head" type="button" id="h-minicampos" aria-expanded="false" aria-controls="p-minicampos"><span class="num">i</span><span class="pname">MinicampOS</span><span class="pdesc">A site for organizations to manage members, events, and attendance.</span><span class="tog" aria-hidden="true"></span></button></h3>
+  <div class="panel" id="p-minicampos" role="region" aria-labelledby="h-minicampos"><div class="body"><div class="gallery" data-count="8" tabindex="0" role="group" aria-roledescription="carousel" aria-label="MinicampOS screenshots"><figure class="slide is-current"><div class="frame"><img src="img/minicampos.png" alt="MinicampOS home page" loading="lazy"></div><figcaption>MinicampOS home page.</figcaption></figure><figure class="slide"><div class="frame"><img src="img/minicampos-dashboard.png" alt="MinicampOS organization dashboard" loading="lazy"></div><figcaption>Organization dashboard with upcoming sessions and attendance rates.</figcaption></figure><figure class="slide"><div class="frame"><img src="img/minicampos-members.png" alt="MinicampOS members table" loading="lazy"></div><figcaption>Members table with roles, join dates, and search.</figcaption></figure><figure class="slide"><div class="frame"><img src="img/minicampos-attendance.png" alt="MinicampOS attendance analytics" loading="lazy"></div><figcaption>Attendance analytics with present, late, absent, and excused counts.</figcaption></figure><figure class="slide"><div class="frame mobile"><img src="img/minicampos-mobile-1.png" alt="MinicampOS mobile events list" loading="lazy"></div><figcaption>Mobile preview: events list.</figcaption></figure><figure class="slide"><div class="frame mobile"><img src="img/minicampos-mobile-2.png" alt="MinicampOS mobile event page" loading="lazy"></div><figcaption>Mobile preview: event page with its sessions and leadership notes.</figcaption></figure><figure class="slide"><div class="frame mobile"><img src="img/minicampos-mobile-3.png" alt="MinicampOS mobile event sessions" loading="lazy"></div><figcaption>Mobile preview: another event with its sessions.</figcaption></figure><figure class="slide"><div class="frame mobile"><img src="img/minicampos-mobile-4.png" alt="MinicampOS mobile data sheets" loading="lazy"></div><figcaption>Mobile preview: data sheets for inventory and attendance.</figcaption></figure></div><div class="info"><p>I made this so an organization can keep its members, events, attendance, and finances in one place instead of five. Members check in by scanning a QR code.</p><dl><dt>Built with</dt><dd>Python, Flask, SQLAlchemy, Alembic, Neon Postgres, Authlib (Google OAuth), Jinja2, Render</dd><dt>Used by</dt><dd>9 organizations, 50+ users</dd><dt>Sign in</dt><dd>Google or email</dd><dt>Status</dt><dd>Live</dd></dl><div class="features"><h4>Features</h4><ul class="feat"><li>Custom roles and fine-grained permissions</li><li>Events, sessions, surveys, and signups</li><li>QR code invites and attendance check-in</li><li>Scoped data sheets with table and matrix views and a formula engine</li></ul><ul class="feat extra" data-more="7"><li>Attendance analytics and customizable dashboard widgets</li><li>Join applications and custom member fields</li><li>Organization calendar plus a unified calendar across orgs</li><li>Announcements and notifications</li><li>Finances tracking with audit history</li><li>Permission-gated CSV, Google Sheets, and full backup exports</li><li>Email and Google OAuth sign-in with account linking</li></ul></div><div class="links"><a href="https://minicampos.onrender.com" rel="noopener">Visit site</a></div></div></div></div>
+</div>
+<div class="row open">
+  <h3><button class="head" type="button" id="h-contextvuln" aria-expanded="true" aria-controls="p-contextvuln"><span class="num">ii</span><span class="pname">ContextVuln</span><span class="pdesc">Ranks which security bugs to fix first.</span><span class="tog" aria-hidden="true"></span></button></h3>
+  <div class="panel" id="p-contextvuln" role="region" aria-labelledby="h-contextvuln"><div class="body"><div class="gallery" data-count="3" tabindex="0" role="group" aria-roledescription="carousel" aria-label="ContextVuln screenshots"><figure class="slide is-current"><div class="frame"><img src="img/contextvuln.png" alt="ContextVuln home page" loading="lazy"></div><figcaption>Home page. Paste a software list or look up one CVE.</figcaption></figure><figure class="slide"><div class="frame"><img src="img/contextvuln-cve.png" alt="ContextVuln CVE-2021-44228 lookup result" loading="lazy"></div><figcaption>Log4Shell (CVE-2021-44228) pulled up with priority score, CVSS, EPSS, and CISA KEV status.</figcaption></figure><figure class="slide"><div class="frame mobile"><img src="img/contextvuln-mobile.png" alt="ContextVuln mobile CVE result" loading="lazy"></div><figcaption>Mobile preview: CVE-2021-44228 lookup result.</figcaption></figure></div><div class="info"><p>Paste the software you run and it ranks the known bugs in it. The score looks at whether attackers already use the bug, how likely that is soon, how bad it is, and whether the machine faces the internet.</p><dl><dt>Built with</dt><dd>Python, Flask, NVD / EPSS / KEV APIs, pandas, NumPy, scikit-learn, Render</dd><dt>Data from</dt><dd>NVD, EPSS, CISA KEV</dd><dt>Status</dt><dd>Live, the first load can take a minute</dd></dl><div class="features"><h4>Features</h4><ul class="feat"><li>Rank a pasted or uploaded inventory, up to 15 rows</li><li>Look up a single CVE</li><li>Search the NVD by description</li></ul><ul class="feat extra" data-more="3"><li>Score uses CISA KEV, EPSS, severity and internet exposure</li><li>A methodology page that shows how the score works</li><li>Runs on live data from NVD and EPSS</li></ul></div><div class="links"><a href="https://contextvuln.onrender.com" rel="noopener">Open the app</a><a href="https://contextvuln.onrender.com/methodology" rel="noopener">How it works</a></div></div></div></div>
+</div>
+<div class="row">
+  <h3><button class="head" type="button" id="h-quicksave" aria-expanded="false" aria-controls="p-quicksave"><span class="num">iii</span><span class="pname">Quick Save</span><span class="pdesc">Right-click an image and it saves and sorts itself into the right folder.</span><span class="tog" aria-hidden="true"></span></button></h3>
+  <div class="panel" id="p-quicksave" role="region" aria-labelledby="h-quicksave"><div class="body"><div class="gallery" data-count="3" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Quick Save screenshots"><figure class="slide is-current"><div class="frame"><img src="img/quicksave-desktop.png" alt="Quick Save desktop library" loading="lazy"></div><figcaption>Desktop library view browsing a demo folder.</figcaption></figure><figure class="slide"><div class="frame"><img src="img/quicksave-folders.png" alt="Quick Save folders and tags screen" loading="lazy"></div><figcaption>Folders and tags screen for auto-sorting rules, aliases, and subreddits.</figcaption></figure><figure class="slide"><div class="frame mobile"><img src="img/quicksave-mobile.png" alt="Quick Save mobile library" loading="lazy"></div><figcaption>Mobile preview: view-only iPhone library over the private network.</figcaption></figure></div><div class="info"><p>A Chrome extension and a Windows tray app. It saves images, GIFs and videos, then sorts each one into a folder by the tags on the post, the subreddit, or the file name. A library window lets me move files around, and the sorting rules keep up. It can also shrink a GIF to fit a size limit.</p><dl><dt>Built with</dt><dd>Python, tkinter, Chrome extension (MV3), native messaging, FFmpeg, Win32 API</dd><dt>Sorting</dt><dd>By tag (ex. <a class="x-link" href="https://x.com" target="_blank" rel="noopener"><svg class="x-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>), subreddit, title or file name</dd><dt>Themes</dt><dd>Light, Dark, Midnight</dd><dt>Status</dt><dd>Personal tool, coming soon</dd></dl><div class="features"><h4>Features</h4><ul class="feat"><li>Right-click Save and Quick save in Chrome and on X</li><li>Sorts into folders by hashtags, subreddit and post title</li><li>Falls back to matching the file name against folder names and keywords</li><li>Hidden tag index, so nothing is written into the media files</li></ul><ul class="feat extra" data-more="6"><li>Library with drag select, then drop files into a folder and they rename to match</li><li>Watches the save folder, so moves in File Explorer stay in sync</li><li>Ctrl+Alt+S saves a copied link or image, handy in Discord</li><li>Shrinks a GIF to fit a size limit</li><li>Light, Dark and Midnight themes</li><li>Browse the library from my phone</li></ul></div><div class="links"><span class="nolink">No public link yet</span></div></div></div></div>
+</div>
+<div class="row">
+  <h3><button class="head" type="button" id="h-noveltracker" aria-expanded="false" aria-controls="p-noveltracker"><span class="num">iv</span><span class="pname">Novel Tracker</span><span class="pdesc">A private reading archive that lives on my own PC.</span><span class="tog" aria-hidden="true"></span></button></h3>
+  <div class="panel" id="p-noveltracker" role="region" aria-labelledby="h-noveltracker"><div class="body"><div class="gallery" data-count="2" tabindex="0" role="group" aria-roledescription="carousel" aria-label="Novel Tracker screenshots"><figure class="slide is-current"><div class="frame"><img src="img/noveltracker-desktop.png" alt="Novel Tracker desktop reading list" loading="lazy"></div><figcaption>Desktop reading list, one row per novel with progress and tags.</figcaption></figure><figure class="slide"><div class="frame mobile"><img src="img/noveltracker-mobile.png" alt="Novel Tracker mobile reading list" loading="lazy"></div><figcaption>Mobile preview: reading list with full-height covers.</figcaption></figure></div><div class="info"><p>My webnovel list lives in one file on my own computer. There are no accounts and no cloud, so the list stays mine. The tracker runs on my PC and I open it from my phone over a private network. I sort the list into my own folders, add covers, rate novels and bump the chapter count with one tap.</p><p>UI inspired by <a href="https://kenmei.co" target="_blank" rel="noopener">Kenmei.co</a>.</p><dl><dt>Built with</dt><dd>Python (stdlib http.server), HTML, CSS, JavaScript, PWA</dd><dt>Data</dt><dd>One local JSON file</dd><dt>Access</dt><dd>My PC, and my phone over a private network</dd><dt>Status</dt><dd>Personal tool, no public link</dd></dl><div class="features"><h4>Features</h4><ul class="feat"><li>All data in a local JSON file that I own</li><li>Open it from my phone over a private network</li><li>Custom folders, and a novel can sit in more than one</li><li>Cover upload, with drag and drop onto a row</li></ul><ul class="feat extra" data-more="3"><li>Chapter +1 button and ratings</li><li>List and grid views</li><li>Reading statistics</li></ul></div><div class="links"><span class="nolink">No public link yet</span></div></div></div></div>
+</div>
+</div></section>
+<section class="about" id="about"><h2>About me</h2></section>
+<footer class="foot" id="contact"><span>2026 minakovii</span><button class="btn" type="button" data-email="minakoyuuu@gmail.com">show email</button></footer>
+</div>
+<script src="script.js"></script>
+<script src="snow.js"></script>
+</body>
 </html>
